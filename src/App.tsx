@@ -1,12 +1,7 @@
-import './App.css'
+import AppRoutes from "./routes/AppRoutes";
 
 function App() {
-
-  return (
-    <>
-      <h1>Blog app</h1>
-    </>
-  )
+  return <AppRoutes />;
 }
 
-export default App
+export default App;
